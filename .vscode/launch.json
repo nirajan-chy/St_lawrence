@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/nirmal/Documents/college/St_lawrence/2nd_semister/oop/lab/chapter2-8/oop-lab-2",
+      "program": "/Users/nirmal/Documents/college/St_lawrence/2nd_semister/oop/lab/chapter2-8/oop-lab-2/build/Debug/outDebug"
+    }
+  ]
+}
